@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AuraScope</string>
+
+    <!-- Notification channels -->
+    <string name="channel_service_name">Servizio AuraScope</string>
+    <string name="channel_service_desc">Servizio di gestione permessi in background</string>
+    <string name="channel_donation_name">Supporta AuraScope</string>
+    <string name="channel_donation_desc">Promemoria donazione</string>
+    <string name="channel_events_name">Eventi Permessi</string>
+    <string name="channel_events_desc">Notifiche sui permessi concessi/revocati</string>
+
+    <!-- Service notification -->
+    <string name="service_notification_title">AuraScope Attivo</string>
+    <string name="service_notification_active">Monitoraggio contesto…</string>
+    <string name="service_notification_context">Contesto: %1$s</string>
+
+    <!-- Toggle -->
+    <string name="toggle_label">AuraScope</string>
+    <string name="toggle_description">Gestisce automaticamente i permessi in base al tuo contesto (auto, casa, riunione).</string>
+    <string name="status_active">Attivo</string>
+    <string name="status_inactive">Inattivo</string>
+
+    <!-- Shizuku -->
+    <string name="shizuku_card_title">Shizuku</string>
+    <string name="shizuku_connected">Connesso — pronto per gestire i permessi</string>
+    <string name="shizuku_needs_permission">Avviato — tocca per concedere il permesso</string>
+    <string name="shizuku_not_running">Non avviato — configurazione richiesta</string>
+    <string name="shizuku_required_title">Shizuku Richiesto</string>
+    <string name="shizuku_required_message">AuraScope richiede Shizuku per concedere e revocare i permessi runtime. Installa e avvia Shizuku prima di procedere.</string>
+    <string name="shizuku_setup_title">Configura Shizuku</string>
+    <string name="shizuku_setup_message">AuraScope usa Shizuku per gestire i permessi Android runtime senza root. Installa Shizuku dal Play Store, poi avvialo tramite ADB o Wireless debugging.\n\nComando ADB:\nadb shell sh /storage/emulated/0/Android/data/moe.shizuku.privileged.api/start.sh</string>
+    <string name="btn_setup_shizuku">Configura Shizuku</string>
+
+    <!-- Events -->
+    <string name="recent_events_title">Azioni Recenti</string>
+    <string name="no_events_yet">Nessuna azione ancora — attiva AuraScope per iniziare.</string>
+
+    <!-- Donation -->
+    <string name="donation_card_title">Ti piace AuraScope?</string>
+    <string name="donation_card_message">AuraScope è gratuito e open source. Se ti protegge la privacy, offrimi un caffè!</string>
+    <string name="donation_notif_title">Ti piace AuraScope?</string>
+    <string name="donation_notif_message">AuraScope è attivo da 7 giorni. Considera di supportare lo sviluppo!</string>
+    <string name="donation_notif_big_text">AuraScope protegge silenziosamente la tua privacy da una settimana. Se lo trovi utile, offrirmi un caffè aiuta a mantenere vivo il progetto! ☕</string>
+    <string name="donation_btn_donate">☕ Offrimi un caffè</string>
+    <string name="donation_btn_later">Forse dopo</string>
+
+    <!-- General buttons -->
+    <string name="btn_setup">Configura</string>
+    <string name="btn_cancel">Annulla</string>
+    <string name="btn_grant">Concedi</string>
+    <string name="btn_later">Dopo</string>
+    <string name="btn_install_shizuku">Installa Shizuku</string>
+
+    <!-- Permissions -->
+    <string name="permissions_required_title">Permessi Necessari</string>
+    <string name="permissions_required_message">AuraScope ha bisogno di accesso ad Activity Recognition, Calendario e Bluetooth per rilevare il tuo contesto (guida, casa, riunione).</string>
+</resources>

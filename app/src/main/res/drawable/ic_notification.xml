@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Icona vettoriale semplice per le notifiche (24x24dp, colore bianco) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24"
+    android:tint="?attr/colorControlNormal">
+    <!-- Scudo stilizzato -->
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M12,2 L3,6 L3,12 C3,16.55 7.08,20.74 12,22 C16.92,20.74 21,16.55 21,12 L21,6 L12,2 Z
+                         M10,17 L6,13 L7.41,11.59 L10,14.17 L16.59,7.58 L18,9 L10,17 Z" />
+</vector>
